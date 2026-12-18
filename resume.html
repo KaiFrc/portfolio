@@ -26,17 +26,17 @@
 <li>Added low-pass filters that turned pulsed infrared signals into analog levels, letting the robot sense ball distance</li>
 <li>Traced false line readings to carpet touching the sensors at about 7 mm clearance, and the team fitted larger wheels to raise it to about 11 mm</li>
 <li>Planned the parts list, choosing $20 motor and driver sets over $150 alternatives to stay near $410 per robot</li></ul>
-<div class="r"><h3>Two-stage op-amp</h3><span>December 2026</span></div>
+<div class="r"><h3>Two-stage CMOS op-amp</h3><span>December 2026</span></div>
 <p class="s">Hand design, team of 3</p>
 <ul><li>Designed a Miller-compensated op-amp at 1.8 V, hand-calculating bias currents and sizes for 8 transistors</li>
 <li>Reached 61.9 dB gain and 98 MHz unity-gain bandwidth in team Cadence simulations (specs: 50 dB, 50 MHz)</li>
 <li>Corrected the DC output from 204 mV to 899 mV (900 mV target) with the team by resizing a current source</li></ul>
-<div class="r"><h3><a href="fpga.html">Showing an image with an FPGA</a></h3><span>April 2026</span></div>
+<div class="r"><h3><a href="fpga.html">FPGA image display over HDMI</a></h3><span>April 2026</span></div>
 <p class="s">RUIEEE Hackathon, team of 3</p>
 <ul><li>Wrote 640x480 VGA timing in Verilog on a Zybo Z7 FPGA, using counters to generate sync and video signals</li>
 <li>Read a 480x480 image from block RAM in step with the timing, at 8-bit color to fit on-chip memory</li>
 <li>Sent the image to a monitor over HDMI with the rgb2dvi IP. At the demo the timing worked, but the colors were wrong and the picture was slanted</li></ul>
-<div class="r"><h3><a href="filter.html">Morse code filter</a></h3><span>December 2025</span></div>
+<div class="r"><h3><a href="filter.html">Morse code bandpass filter</a></h3><span>December 2025</span></div>
 <p class="s">Principles of EE II, two-person lab, did the design, build and testing</p>
 <ul><li>Built a multiple-feedback filter (LTspice Q of 25) to isolate a 2.85 kHz signal from 1.87 and 4.33 kHz tones</li>
 <li>Traced dropouts to broken breadboard wires, then checked the peak on an oscilloscope. It was slightly above the 2.85 kHz target</li></ul>
@@ -62,4 +62,6 @@
 <dl><dt>Hardware</dt><dd>PCB design, SMD soldering, ARM Cortex-M7, Arduino, Zybo Z7 FPGA, SPI, I2C, oscilloscope, multimeter</dd>
 <dt>Design tools</dt><dd>KiCad, Cadence Virtuoso, LTspice, Vivado</dd>
 <dt>Programming</dt><dd>C++, Verilog, MATLAB, Java</dd></dl></section>
-</div></div></article></main><footer><div><p>I'm looking for a hardware internship for summer 2027.</p><a href="mailto:kks135@scarletmail.rutgers.edu">kks135@scarletmail.rutgers.edu</a><a href="https://www.linkedin.com/in/kaisugrue/">LinkedIn</a><a href="https://github.com/KaiFrc">GitHub</a></div></footer></body></html>
+</div></div></article></main><footer><div><p>I'm looking for a hardware internship for summer 2027.</p><a href="mailto:kks135@scarletmail.rutgers.edu">kks135@scarletmail.rutgers.edu</a><a href="https://www.linkedin.com/in/kaisugrue/">LinkedIn</a><a href="https://github.com/KaiFrc">GitHub</a></div></footer><script>{const d=document.createElement('dialog');d.className='zoom';d.setAttribute('aria-label','Larger picture');const x=document.createElement('button');x.textContent='Close';const w=document.createElement('div');w.tabIndex=0;d.append(x,w);document.body.append(d);x.onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};
+const open=i=>{const a=i.closest('.an'),c=(a||i).cloneNode(true),m=a?c.querySelector('img'):c;m.removeAttribute('loading');m.removeAttribute('role');m.removeAttribute('tabindex');m.style.cssText='';c.style.width=Math.min(+i.getAttribute('width'),Math.max(innerWidth*.92,i.clientWidth*2.2))+'px';w.replaceChildren(c);d.showModal();w.scrollTo(0,0)};
+document.querySelectorAll('figure img').forEach(i=>{if(i.closest('#home'))return;i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','Enlarge: '+i.alt);i.onclick=()=>open(i);i.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}}})}</script></body></html>
