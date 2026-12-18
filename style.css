@@ -41,3 +41,4 @@ footer{background:var(--g);color:#fff;margin-top:80px}footer div{max-width:1120p
 @media(min-width:761px){.hd.pic{padding:20px max(40px,calc(50% - 520px)) 48px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:44px}.hd.pic>div{padding:0}.hd.pic figure{align-self:center}.hd.pic figure img{border-radius:4px}.hd.pic figcaption{padding:10px 0 0}#home .hd img,#robot .hd img{flex:none}}
 .hd figcaption{text-align:center}.bd>p,.bd>h2,.bd>.scroll,.bd>.sum,.bd>section{max-width:720px}
 @media(min-width:761px){#resume .hd>h1{max-width:1120px}#resume .in{max-width:none}.hd.pic figcaption{padding:10px 0 0}}
+.dl{margin-top:14px!important}.dl a{display:inline-block;background:var(--g);color:#fff;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:4px}.dl a:hover{background:var(--gd)}footer a{padding:9px 0}
